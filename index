@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>League Of Scrims</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background: #f5f5f5; }
+    h1 { color: #1e90ff; }
+    p { max-width: 600px; margin: 20px auto; font-size: 18px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>League Of Scrims</h1>
+  <p>
+    League Of Scrims is a community project organizing League of Legends scrims and tournaments.  
+    We use Riot's Tournament API to generate match codes, manage games, and track results.  
+    Two play modes: 5v5 premade teams and solo mode where players are auto-matched into teams.  
+    Everything runs on Discord, and a web panel is planned for the future.
+  </p>
+</body>
+</html>
